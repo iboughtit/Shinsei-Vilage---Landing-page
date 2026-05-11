@@ -171,21 +171,56 @@ body {
   text-shadow: 0 4px 10px rgba(0, 0, 0, 0.85);
 }
 
+.hero-content {
+  position: absolute;
+  z-index: 5;
+  top: 235px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+}
+
+.monkey {
+  position: absolute;
+  z-index: 8;
+  left: 50%;
+  top: 165px;
+  transform: translateX(-50%);
+  width: 320px;
+  height: auto;
+  filter: drop-shadow(0 20px 25px rgba(0, 0, 0, 0.7));
+  animation: floatCharacter 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
 .mint-btn {
-  margin-top: 65px;
+  position: absolute;
+  z-index: 20;
+  top: 405px;
+  left: 50%;
+  transform: translateX(-50%);
+
   width: 230px;
   height: 55px;
   border: none;
   outline: none;
   cursor: pointer;
+
   background-color: #f4df9c;
   color: #111;
+
   font-family: "Orbitron", sans-serif;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 2px;
-  position: relative;
+
   clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%, 8% 50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
   transition: 0.35s ease;
 }
@@ -212,7 +247,7 @@ body {
 
 .mint-btn:hover {
   background-color: #ffffff;
-  transform: translateY(-5px) scale(1.04);
+  transform: translateX(-50%) translateY(-5px) scale(1.04);
   box-shadow: 0 15px 35px rgba(245, 216, 137, 0.5);
 }
 
